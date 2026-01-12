@@ -1,0 +1,3 @@
+Página web del ejercicio del backend de nodejs con mysql
+
+https://blog.prosite.dev/api-rest-con-nodejs-express-y-mysql/
